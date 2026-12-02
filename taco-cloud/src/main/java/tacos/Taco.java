@@ -33,7 +33,7 @@ public class Taco {
   @ManyToMany()
   private List<Ingredient> ingredients = new ArrayList<>();
   
-  public void addIngredient(Ingredient ingredient) {
+    public void addIngredient(Ingredient ingredient) {
     this.ingredients.add(ingredient);
   }
 
@@ -46,5 +46,4 @@ public class Taco {
     }
     return total;
   }
-
 }
